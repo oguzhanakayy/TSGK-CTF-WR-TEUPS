@@ -1,0 +1,1 @@
+Bize verilen dll dosyasını dnspy aracıyla reverse edince kaynak koddan hexli flagi alıyoruz.

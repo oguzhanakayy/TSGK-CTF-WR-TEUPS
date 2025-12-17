@@ -1,0 +1,20 @@
+ZIP dosyası açıldığında klasör boş gibi görünür; ancak aslında gizli ve sistem dosyaları içerir.
+dir /a komutu kullanılarak tüm dosyalar listelenir ve kullanıcıya ait SID isimli bir klasör tespit edilir. Bu klasör Hidden (H) ve System (S) özniteliklerine sahiptir. Görünür yapmak için:
+
+attrib -s -h S-1-5-...
+
+
+Klasör içinde INFO2 adlı bir dosya bulunur. INFO2 de gizlidir ve aynı şekilde görünür yapılır:
+
+attrib -s -h INFO2
+
+
+INFO2 dosyası Notepad ile açıldığında veriler düzgün okunamaz çünkü bu dosya Recycle Bin kayıtlarını özel bir formatta tutar. Bu nedenle ipucunda belirtilen Rifiuti aracı kullanılır:
+
+rifiuti.exe INFO2
+
+
+Rifiuti çıktısında silinen dosyaların adı, yolu, boyutu ve silinme zamanı görüntülenir.
+Analiz sonucunda flag.rtf dosyasının silinme zamanı şu şekilde bulunur:
+
+2018-11-04 02:43:31

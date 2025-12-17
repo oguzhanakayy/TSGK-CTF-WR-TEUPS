@@ -1,0 +1,1 @@
+Bize verilen .docx dosyasını zip e çeviriyoruz ve klasik Word belgesinin xml dosyaları arasında olan document.xml de flagi görebiliyoruz.

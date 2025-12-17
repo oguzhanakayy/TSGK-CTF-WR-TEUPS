@@ -1,0 +1,42 @@
+Soruda bize verilenler:
+e: 65537
+c: 13346415865672788981453181825608644852808224914200775
+n: 71331867574288209526213878407751545912755788290808683
+ 
+Keylere baktığımızda RSA algoritmasını kullanarak çözeceğimizi anlıyoruz ve ilk adım olan n yi faktörize etmekle başlıyoruz.
+n yi factordb veya herhangi bir yerden faktörize ettiğimizde aşağıdaki çıktıyı alıyoruz:
+
+p = 240746297292313499655267697
+q = 296294764972759891910160539
+
+p ve q değerini kullanarakta çözüm scriptimizi yazıyoruz örnek çözüm scripti:
+
+from Crypto.Util.number import long_to_bytes
+
+# Verilenler
+e = 65537
+c = 13346415865672788981453181825608644852808224914200775
+n = 71331867574288209526213878407751545912755788290808683
+
+# Faktörler (bulduğumuz)
+p = 240746297292313499655267697
+q = 296294764972759891910160539
+
+# Kontrol
+assert p * q == n, "Faktörleme yanlış!"
+
+# φ(n) hesapla
+phi = (p - 1) * (q - 1)
+print(f"φ(n) = {phi}")
+
+# Özel anahtar d'yi bul
+d = pow(e, -1, phi)
+print(f"d = {d}")
+
+# Şifreyi çöz
+m = pow(c, d, n)
+print(f"Çözülmüş m = {m}")
+
+# Byte'a çevir (flag'i bul)
+flag = long_to_bytes(m).decode()
+print(f"Flag: {flag}")

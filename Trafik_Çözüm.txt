@@ -1,0 +1,10 @@
+Pcap dosyasını incelediğimizde bir UDP paketine veri yazıldığını görüyoruz. Yazılan veriyi herhangi bir base64 decoder ile decode ettiğimizde aşağıdaki çıktıyı elde ediyoruz.
+Base64 ile decode etmemiz gereken data:
+NTQ1MzQ3NEI3QjQ4MzM1ODVGNTczMTUyMzM1MzM0NTI0QjdE
+
+Decode edince çıkan sonuç:
+5453474B7B4833585F573152335334524B7D
+
+Çıkan sonuca baktığımızda hexli bir veri olduğunu anlayıp herhangi bir hex to text aracı ile text e çevirip flagi alıyoruz.
+
+Flag: TSGK{H3X_W1R3S4RK}

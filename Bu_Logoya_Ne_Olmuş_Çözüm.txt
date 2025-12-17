@@ -1,0 +1,2 @@
+Görseli herhangi bir hex editör ile incelediğimizde flagi hex datalarının arasında görebiliyoruz.
+Flag: TSGK{H3X_CH3CK}

@@ -1,0 +1,2 @@
+Bize verilen görselin metadatasında şöyle bir şey görüyoruz: pp=l0v3s1b3r bu şiferyi steghide aracında kullanarak görselimizi inceliyoruz ve steghide bize bir txt dosyası veriyor. txt dosyasının içinde de bir drive linki. drive bizi bu dosyaya götürüyor https://drive.google.com/file/d/1fGJnQksmA6JGwPvSpXd77P1BvtEjM_AR/view?usp=sharing
+dosyayı inidirip içindeki flag.txt yi açmaya çalışınca bizden şifre istiyor. Bu şifreyi de john gibi bir araçla kırıp flagi alıyoruz.

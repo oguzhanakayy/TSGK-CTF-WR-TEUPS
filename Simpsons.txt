@@ -1,0 +1,1 @@
+Bize verilen dosyanın strings değerlerine baktığımızda bir mega linki görüyoruz ve o linke gidiyoruz. Mega linki bizi bir videoya götürüyor 6 saniyelik. Bu videodaki sesi extract edip sonic visualiser da layer diyip add spectogram dediğimizde flag i alıyoruz

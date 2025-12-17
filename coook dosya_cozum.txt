@@ -1,0 +1,3 @@
+Verilen pcap dosyasında png header a göre(https://medium.com/@0xwan/png-structure-for-beginner-8363ce2a9f73 bu kaynaktan inceleyebilirsiniz) 
+filtreleme yaptığımızda 4 tane içinde png olan paket görüyoruz. bu paketleri png olarak save ledigimizde 4 tane qr kod parçası geliyor ve bu parçalarıda birleştirdiğimizde bir link elde ediyoruz. link: https://drive.google.com/file/d/1_2rO-wh4Sfj4D_TrDmW137KNQnbVwpuT/view?usp=sharing
+bu linki açtığımızda içinde 500 klasör her klasörün altında da 5 tane klasör klasörlerin altında da txt dosyaları olan bir yapı görüyoruz. Bu yapıyıda herhangi bir script ile okugumuzda 310. klasörün altındaki 4. klasörde flagi alabiliyoruz.
